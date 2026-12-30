@@ -31,3 +31,5 @@ Thumbs.db
 *.log
 npm-debug.log*
 pnpm-debug.log*
+# Clerk settings (never commit)
+server/.env.clerk
